@@ -1,0 +1,276 @@
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created: cannot connect to chrome at 127.0.0.1:54777
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0x69b3c3+10713]
+	undetected_chromedriver!GetHandleVerifier [0x69b404+10754]
+	undetected_chromedriver!(No symbol) [0x498f1e]
+	undetected_chromedriver!(No symbol) [0x48c928]
+	undetected_chromedriver!(No symbol) [0x4d4882]
+	undetected_chromedriver!(No symbol) [0x4cacc5]
+	undetected_chromedriver!(No symbol) [0x4caae6]
+	undetected_chromedriver!(No symbol) [0x51137f]
+	undetected_chromedriver!(No symbol) [0x510b97]
+	undetected_chromedriver!(No symbol) [0x505346]
+	undetected_chromedriver!(No symbol) [0x4d8649]
+	undetected_chromedriver!(No symbol) [0x4d9414]
+	undetected_chromedriver!GetHandleVerifier [0x92bf26+2a1276]
+	undetected_chromedriver!GetHandleVerifier [0x9274db+29c82b]
+	undetected_chromedriver!GetHandleVerifier [0x94863b+2bd98b]
+	undetected_chromedriver!GetHandleVerifier [0x6b4a16+29d66]
+	undetected_chromedriver!GetHandleVerifier [0x6bb6cd+30a1d]
+	undetected_chromedriver!GetHandleVerifier [0x6a3f88+192d8]
+	undetected_chromedriver!GetHandleVerifier [0x6a4135+19485]
+	undetected_chromedriver!GetHandleVerifier [0x68cd8f+20df]
+	KERNEL32!BaseThreadInitThunk [0x76fa5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77a9e00b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77a9df91+231]
+
+2026-07-02 15:33:29.001124
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created: cannot connect to chrome at 127.0.0.1:51076
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xdcb3c3+10713]
+	undetected_chromedriver!GetHandleVerifier [0xdcb404+10754]
+	undetected_chromedriver!(No symbol) [0xbc8f1e]
+	undetected_chromedriver!(No symbol) [0xbbc928]
+	undetected_chromedriver!(No symbol) [0xc04882]
+	undetected_chromedriver!(No symbol) [0xbfacc5]
+	undetected_chromedriver!(No symbol) [0xbfaae6]
+	undetected_chromedriver!(No symbol) [0xc4137f]
+	undetected_chromedriver!(No symbol) [0xc40b97]
+	undetected_chromedriver!(No symbol) [0xc35346]
+	undetected_chromedriver!(No symbol) [0xc08649]
+	undetected_chromedriver!(No symbol) [0xc09414]
+	undetected_chromedriver!GetHandleVerifier [0x105bf26+2a1276]
+	undetected_chromedriver!GetHandleVerifier [0x10574db+29c82b]
+	undetected_chromedriver!GetHandleVerifier [0x107863b+2bd98b]
+	undetected_chromedriver!GetHandleVerifier [0xde4a16+29d66]
+	undetected_chromedriver!GetHandleVerifier [0xdeb6cd+30a1d]
+	undetected_chromedriver!GetHandleVerifier [0xdd3f88+192d8]
+	undetected_chromedriver!GetHandleVerifier [0xdd4135+19485]
+	undetected_chromedriver!GetHandleVerifier [0xdbcd8f+20df]
+	KERNEL32!BaseThreadInitThunk [0x76fa5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77a9e00b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77a9df91+231]
+
+2026-07-02 15:37:56.651402
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created: cannot connect to chrome at 127.0.0.1:63552
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0x46b3c3+10713]
+	undetected_chromedriver!GetHandleVerifier [0x46b404+10754]
+	undetected_chromedriver!(No symbol) [0x268f1e]
+	undetected_chromedriver!(No symbol) [0x25c928]
+	undetected_chromedriver!(No symbol) [0x2a4882]
+	undetected_chromedriver!(No symbol) [0x29acc5]
+	undetected_chromedriver!(No symbol) [0x29aae6]
+	undetected_chromedriver!(No symbol) [0x2e137f]
+	undetected_chromedriver!(No symbol) [0x2e0b97]
+	undetected_chromedriver!(No symbol) [0x2d5346]
+	undetected_chromedriver!(No symbol) [0x2a8649]
+	undetected_chromedriver!(No symbol) [0x2a9414]
+	undetected_chromedriver!GetHandleVerifier [0x6fbf26+2a1276]
+	undetected_chromedriver!GetHandleVerifier [0x6f74db+29c82b]
+	undetected_chromedriver!GetHandleVerifier [0x71863b+2bd98b]
+	undetected_chromedriver!GetHandleVerifier [0x484a16+29d66]
+	undetected_chromedriver!GetHandleVerifier [0x48b6cd+30a1d]
+	undetected_chromedriver!GetHandleVerifier [0x473f88+192d8]
+	undetected_chromedriver!GetHandleVerifier [0x474135+19485]
+	undetected_chromedriver!GetHandleVerifier [0x45cd8f+20df]
+	KERNEL32!BaseThreadInitThunk [0x76fa5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77a9e00b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77a9df91+231]
+
+2026-07-02 15:40:09.946491
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created: cannot connect to chrome at 127.0.0.1:57542
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0xa2b3c3+10713]
+	undetected_chromedriver!GetHandleVerifier [0xa2b404+10754]
+	undetected_chromedriver!(No symbol) [0x828f1e]
+	undetected_chromedriver!(No symbol) [0x81c928]
+	undetected_chromedriver!(No symbol) [0x864882]
+	undetected_chromedriver!(No symbol) [0x85acc5]
+	undetected_chromedriver!(No symbol) [0x85aae6]
+	undetected_chromedriver!(No symbol) [0x8a137f]
+	undetected_chromedriver!(No symbol) [0x8a0b97]
+	undetected_chromedriver!(No symbol) [0x895346]
+	undetected_chromedriver!(No symbol) [0x868649]
+	undetected_chromedriver!(No symbol) [0x869414]
+	undetected_chromedriver!GetHandleVerifier [0xcbbf26+2a1276]
+	undetected_chromedriver!GetHandleVerifier [0xcb74db+29c82b]
+	undetected_chromedriver!GetHandleVerifier [0xcd863b+2bd98b]
+	undetected_chromedriver!GetHandleVerifier [0xa44a16+29d66]
+	undetected_chromedriver!GetHandleVerifier [0xa4b6cd+30a1d]
+	undetected_chromedriver!GetHandleVerifier [0xa33f88+192d8]
+	undetected_chromedriver!GetHandleVerifier [0xa34135+19485]
+	undetected_chromedriver!GetHandleVerifier [0xa1cd8f+20df]
+	KERNEL32!BaseThreadInitThunk [0x76fa5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77a9e00b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77a9df91+231]
+
+2026-07-02 15:44:17.337326
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created: cannot connect to chrome at 127.0.0.1:64396
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	undetected_chromedriver!GetHandleVerifier [0x11ca543+103f3]
+	undetected_chromedriver!GetHandleVerifier [0x11ca584+10434]
+	undetected_chromedriver!(No symbol) [0xfca53e]
+	undetected_chromedriver!(No symbol) [0xfbdf48]
+	undetected_chromedriver!(No symbol) [0x10053a2]
+	undetected_chromedriver!(No symbol) [0xffb695]
+	undetected_chromedriver!(No symbol) [0xffb4b6]
+	undetected_chromedriver!(No symbol) [0x1041dcf]
+	undetected_chromedriver!(No symbol) [0x10415e7]
+	undetected_chromedriver!(No symbol) [0x1035e66]
+	undetected_chromedriver!(No symbol) [0x1009159]
+	undetected_chromedriver!(No symbol) [0x1009f24]
+	undetected_chromedriver!GetHandleVerifier [0x1454bba+29aa6a]
+	undetected_chromedriver!GetHandleVerifier [0x1450119+295fc9]
+	undetected_chromedriver!GetHandleVerifier [0x147103e+2b6eee]
+	undetected_chromedriver!GetHandleVerifier [0x11e37f6+296a6]
+	undetected_chromedriver!GetHandleVerifier [0x11ea91d+307cd]
+	undetected_chromedriver!GetHandleVerifier [0x11d2d18+18bc8]
+	undetected_chromedriver!GetHandleVerifier [0x11d2ec5+18d75]
+	undetected_chromedriver!GetHandleVerifier [0x11bc05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x76fa5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77a9e00b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77a9df91+231]
+
+2026-07-03 12:16:03.924432
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Downloading Chrome Driver... This may take some time. Undetected mode requires download every run!
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created
+from unknown error: Could not remove old devtools port file. Perhaps the given user-data-dir at --user-data-dir=C:\temp\auto-job-apply-profile is still attached to a running Chrome or Chromium process; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff66146e1b5+153f5]
+	chromedriver!GetHandleVerifier [0x7ff66146e210+15450]
+	chromedriver!(No symbol) [0x7ff660fa5bbd]
+	chromedriver!(No symbol) [0x7ff660fee65e]
+	chromedriver!(No symbol) [0x7ff660fe9906]
+	chromedriver!(No symbol) [0x7ff660fe3c4f]
+	chromedriver!(No symbol) [0x7ff661037a31]
+	chromedriver!(No symbol) [0x7ff661037296]
+	chromedriver!(No symbol) [0x7ff660ff361c]
+	chromedriver!(No symbol) [0x7ff660ff4543]
+	chromedriver!GetHandleVerifier [0x7ff661a39791+5e09d1]
+	chromedriver!GetHandleVerifier [0x7ff661a33b3b+5dad7b]
+	chromedriver!GetHandleVerifier [0x7ff661a59315+600555]
+	chromedriver!GetHandleVerifier [0x7ff66148bf5e+3319e]
+	chromedriver!GetHandleVerifier [0x7ff66149474c+3b98c]
+	chromedriver!GetHandleVerifier [0x7ff661478284+1f4c4]
+	chromedriver!GetHandleVerifier [0x7ff661478414+1f654]
+	chromedriver!GetHandleVerifier [0x7ff66145b0a7+22e7]
+	KERNEL32!BaseThreadInitThunk [0x7ffcd8aee957+17]
+	ntdll!RtlUserThreadStart [0x7ffcd986ad6c+2c]
+
+2026-07-05 15:52:31.680979
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created
+from unknown error: Could not remove old devtools port file. Perhaps the given user-data-dir at --user-data-dir=C:\temp\auto-job-apply-profile is still attached to a running Chrome or Chromium process; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff66146e1b5+153f5]
+	chromedriver!GetHandleVerifier [0x7ff66146e210+15450]
+	chromedriver!(No symbol) [0x7ff660fa5bbd]
+	chromedriver!(No symbol) [0x7ff660fee65e]
+	chromedriver!(No symbol) [0x7ff660fe9906]
+	chromedriver!(No symbol) [0x7ff660fe3c4f]
+	chromedriver!(No symbol) [0x7ff661037a31]
+	chromedriver!(No symbol) [0x7ff661037296]
+	chromedriver!(No symbol) [0x7ff660ff361c]
+	chromedriver!(No symbol) [0x7ff660ff4543]
+	chromedriver!GetHandleVerifier [0x7ff661a39791+5e09d1]
+	chromedriver!GetHandleVerifier [0x7ff661a33b3b+5dad7b]
+	chromedriver!GetHandleVerifier [0x7ff661a59315+600555]
+	chromedriver!GetHandleVerifier [0x7ff66148bf5e+3319e]
+	chromedriver!GetHandleVerifier [0x7ff66149474c+3b98c]
+	chromedriver!GetHandleVerifier [0x7ff661478284+1f4c4]
+	chromedriver!GetHandleVerifier [0x7ff661478414+1f654]
+	chromedriver!GetHandleVerifier [0x7ff66145b0a7+22e7]
+	KERNEL32!BaseThreadInitThunk [0x7ffcd8aee957+17]
+	ntdll!RtlUserThreadStart [0x7ffcd986ad6c+2c]
+
+2026-07-05 15:55:55.938098
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Logging in with a guest profile, Web history will not be saved!
+Failed to create Chrome Session, retrying with guest profile
+Message: session not created
+from unknown error: Could not remove old devtools port file. Perhaps the given user-data-dir at --user-data-dir=C:\temp\auto-job-apply-profile is still attached to a running Chrome or Chromium process; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6013be1b5+153f5]
+	chromedriver!GetHandleVerifier [0x7ff6013be210+15450]
+	chromedriver!(No symbol) [0x7ff600ef5bbd]
+	chromedriver!(No symbol) [0x7ff600f3e65e]
+	chromedriver!(No symbol) [0x7ff600f39906]
+	chromedriver!(No symbol) [0x7ff600f33c4f]
+	chromedriver!(No symbol) [0x7ff600f87a31]
+	chromedriver!(No symbol) [0x7ff600f87296]
+	chromedriver!(No symbol) [0x7ff600f4361c]
+	chromedriver!(No symbol) [0x7ff600f44543]
+	chromedriver!GetHandleVerifier [0x7ff601989791+5e09d1]
+	chromedriver!GetHandleVerifier [0x7ff601983b3b+5dad7b]
+	chromedriver!GetHandleVerifier [0x7ff6019a9315+600555]
+	chromedriver!GetHandleVerifier [0x7ff6013dbf5e+3319e]
+	chromedriver!GetHandleVerifier [0x7ff6013e474c+3b98c]
+	chromedriver!GetHandleVerifier [0x7ff6013c8284+1f4c4]
+	chromedriver!GetHandleVerifier [0x7ff6013c8414+1f654]
+	chromedriver!GetHandleVerifier [0x7ff6013ab0a7+22e7]
+	KERNEL32!BaseThreadInitThunk [0x7ffcd8aee957+17]
+	ntdll!RtlUserThreadStart [0x7ffcd986ad6c+2c]
+
+2026-07-05 15:56:30.219722
+Using Brave browser at 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe'
+IF YOU HAVE MORE THAN 10 TABS OPENED, PLEASE CLOSE OR BOOKMARK THEM! Or it's highly likely that application will just open browser and not do anything!
+Will login with a guest profile, browsing history will not be saved in the browser!
